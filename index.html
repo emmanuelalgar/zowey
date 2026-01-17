@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medicine Reminder Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>💊 Medicine Reminder</h1>
+            <p class="subtitle">Set your timer and get notified when it's time for your medicine</p>
+        </div>
+
+        <div class="main-content">
+            <div class="timer-display" id="timerDisplay">
+                <div class="time-value" id="timeValue">00:00:00</div>
+                <div class="timer-status" id="timerStatus">Timer Not Set</div>
+            </div>
+
+            <div class="control-panel">
+                <div class="input-group">
+                    <label for="hours">Hours</label>
+                    <input type="number" id="hours" min="0" max="23" value="0">
+                </div>
+                <div class="input-group">
+                    <label for="minutes">Minutes</label>
+                    <input type="number" id="minutes" min="0" max="59" value="0">
+                </div>
+                <div class="input-group">
+                    <label for="seconds">Seconds</label>
+                    <input type="number" id="seconds" min="0" max="59" value="0">
+                </div>
+            </div>
+
+            <div class="button-group">
+                <button class="btn btn-primary" id="startBtn">Start Timer</button>
+                <button class="btn btn-secondary" id="pauseBtn" disabled>Pause</button>
+                <button class="btn btn-danger" id="resetBtn" disabled>Reset</button>
+            </div>
+
+            <div class="led-status" id="ledStatus">
+                <div class="led-indicator" id="ledIndicator"></div>
+                <div class="led-text" id="ledText">LED Status: Ready</div>
+            </div>
+
+            <div class="notification-section">
+                <h3>Recent Notifications</h3>
+                <div class="notifications" id="notifications"></div>
+            </div>
+        </div>
+
+        <div class="modal" id="alarmModal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>⏰ Medicine Time!</h2>
+                </div>
+                <div class="modal-body">
+                    <p class="alarm-message">Please take your medicine now!</p>
+                    <div class="alarm-animation">💊</div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-primary" id="dismissAlarmBtn">Dismiss</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+

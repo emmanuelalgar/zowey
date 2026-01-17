@@ -1,0 +1,27 @@
+{
+  "name": "medicine-reminder-timer",
+  "version": "1.0.0",
+  "description": "Web-based medicine reminder timer with hardware integration (alarm and LED)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "medicine",
+    "reminder",
+    "timer",
+    "robotics",
+    "hardware"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.14.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
+
